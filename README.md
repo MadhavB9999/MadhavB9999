@@ -25,16 +25,91 @@
 
 ## About Me
 
-I’m a programmer passionate about building elegant developer tools, command-line utilities, automation systems, and open-source projects that solve real-world problems.
 
-I particularly enjoy:
+# Hi, I'm Madhav Bhardwaj 👋
 
-* crafting polished terminal experiences
-* designing expressive documentation
-* building productivity-focused tools
-* experimenting with APIs, TUI frameworks, and automation ecosystems
+### Full-Stack Developer | Computer Science & Mathematics | Quantitative Analytics
 
-I build terminal-native developer tools, automation systems, and polished open-source software with a strong focus on usability and documentation.
+## 👨‍💻 About Me
+
+I'm a Computer Science Honours student at the University of Saskatchewan, minoring in Mathematics, with professional experience in full-stack software development and enterprise IT operations.
+
+My technical background spans scalable web applications, RESTful API development, database management, cloud technologies, and data analytics. I'm particularly interested in the intersection of computer science, mathematics, and quantitative finance.
+
+Through JPMorgan Chase & Co.'s Quantitative Research Job Simulation, I've gained practical experience in financial data analysis, commodity contract valuation, and credit risk modeling.
+
+I'm passionate about solving complex problems, writing maintainable code, and developing practical, data-driven solutions.
+
+## 🛠️ Languages & Technologies
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Web Development
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Data Science & Quantitative Analysis
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
+### Cloud, IT & Development Tools
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+## 💼 Professional Experience
+
+- **Full-Stack Web Developer** — RSOL Technologies
+- **IT Support Coordinator (Co-op)** — Edgewood Health Networks
+- **Quantitative Research Job Simulation** — JPMorgan Chase & Co. via Forage
+
+## 🚀 Featured Projects
+
+### Community Tool Share Platform
+
+A full-stack web application supporting community-based tool sharing, built with React, Node.js, Express, and PostgreSQL.
+
+### Rain Flow Analytics
+
+A Python-based data analytics project focused on rainfall pattern analysis, data visualization, and statistical insights.
+
+[View Live Demo](https://rain-flow-analytics-mdhv.vercel.app)
+
+## 🔬 Areas of Interest
+
+- Software Engineering & System Design
+- Artificial Intelligence & Data Science
+- Quantitative Finance & Financial Modeling
+- Algorithms & Mathematical Computing
+- Cloud Computing & IT Infrastructure
+- Open-Source Development
+
+## 🎓 Education
+
+**University of Saskatchewan**
+
+Bachelor of Science Honours in Computer Science  
+Minor in Mathematics
+
+---
+
+*Combining computational thinking, mathematical reasoning, and software engineering to solve real-world problems.*
 
 ---
 
